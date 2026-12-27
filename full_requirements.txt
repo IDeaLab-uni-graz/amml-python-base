@@ -7,8 +7,8 @@ pytorch-lightning==2.6.6
 optuna==5.1.0
 pytest==9.2.0
 nc_py_api==0.31.0
-mlflow==3.18.2
-python-box[all]==8.1.0
+mlflow==3.19.0
+python-box[all]==8.2.0
 #Should we keep the following packages:
 tabulate==0.10.0
 ray==2.61.0
